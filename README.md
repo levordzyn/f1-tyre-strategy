@@ -147,3 +147,7 @@ without downloading telemetry.
 
 See `docs/PROJECT_ARCHITECTURE.md` and `docs/LIMITATIONS.md` for the full
 assumptions and validation protocol.
+
+## License
+
+Released under the [MIT License](LICENSE).
