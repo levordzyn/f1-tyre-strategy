@@ -1,0 +1,396 @@
+# 01_REPOSITORY_AND_EVIDENCE_INVENTORY.md
+
+**Generated:** 2026-11-17T21:32:34.726027
+**Root:** .
+
+## Git Repository
+- Branch: N/A
+- Commit: N/A
+- Status: N/A
+
+## File Inventories
+
+### Python Scripts
+- **fetch_openf1.py**: 26,650 bytes, modified 2026-11-17T08:23:12.206004, SHA256: 13bca963feaf5dfd...
+- **clean_laps_v3.py**: 26,070 bytes, modified 2026-11-17T10:40:14.773695, SHA256: 378de2d338e90d6d...
+- **phase3_rebuild.py**: 14,545 bytes, modified 2026-11-17T21:04:07.461919, SHA256: 12ab13657431f0e4...
+- **stage4_mixed_effects.py**: 16,400 bytes, modified 2026-11-17T11:39:11.515990, SHA256: b06ff7ddb2996973...
+- **stage5_survival_v6.py**: 16,604 bytes, modified 2026-11-17T12:05:49.902587, SHA256: c18b2b15979c683e...
+- **pit_sc_model_final.py**: 18,805 bytes, modified 2026-11-17T19:42:12.127236, SHA256: 060a23359ae5c405...
+- **simulator_v2.py**: 20,460 bytes, modified 2026-11-17T21:03:46.246544, SHA256: 101a6d088bf3bd7e...
+- **phase8_backtest_only.py**: 8,091 bytes, modified 2026-11-17T20:26:24.554218, SHA256: 4bff51a3bbedf20e...
+- **phase8_sensitivity.py**: 4,171 bytes, modified 2026-11-17T20:27:17.238459, SHA256: 18f26381542faa57...
+- **fix_sc_periods_v4.py**: 1,902 bytes, modified 2026-11-17T19:38:47.025168, SHA256: 5a6a5823c68f79cd...
+
+### Sql Files
+
+### Databases
+- **tyre.db**: 230,023,168 bytes, modified 2026-11-17T21:08:58.173347, SHA256: 0e8e8efba10ba0e8...
+- **f1.db**: MISSING
+
+### Documentation
+- **PROJECT_ARCHITECTURE.md**: 27,737 bytes, modified 2026-11-17T21:05:58.243659, SHA256: 30b0b1c72f409a75...
+- **STAGE4_SUMMARY.md**: 5,731 bytes, modified 2026-11-17T11:41:12.962437, SHA256: 9e43b77e06d6e357...
+- **STAGE5_SUMMARY.md**: 4,205 bytes, modified 2026-11-17T12:07:33.841684, SHA256: bfc7ddf899675f05...
+- **STAGE6_SUMMARY.md**: 5,507 bytes, modified 2026-11-17T19:43:43.102397, SHA256: e04f5b11815dda72...
+- **STAGE7_SUMMARY.md**: 5,335 bytes, modified 2026-11-17T20:06:04.611642, SHA256: a170c9a126e20eb4...
+- **STAGE8_SUMMARY.md**: 5,426 bytes, modified 2026-11-17T20:28:36.367215, SHA256: 2e2083b9e208fdaa...
+- **REPAIR_CHANGELOG.md**: 21,238 bytes, modified 2026-11-17T21:07:50.087374, SHA256: d17a08bade1ee0b4...
+- **LIMITATIONS.md**: 11,075 bytes, modified 2026-11-17T21:07:09.824889, SHA256: ee36759a6903a467...
+- **COMPLETE_TECHNICAL_AUDIT.md**: 14,340 bytes, modified 2026-11-17T07:32:04.398899, SHA256: 48ae1c8ff5c70c06...
+- **DATA_QUALITY_REPORT.md**: 9,542 bytes, modified 2026-11-17T07:34:07.129690, SHA256: 7fb4477ddce79c6b...
+- **MATHEMATICAL_AUDIT.md**: 14,776 bytes, modified 2026-11-17T07:35:10.777283, SHA256: b90e39daf7ca72db...
+- **MODEL_IMPROVEMENT_PLAN.md**: 17,202 bytes, modified 2026-11-17T07:36:18.587662, SHA256: 5b2e2673f7975957...
+- **TEST_REPORT.md**: 12,029 bytes, modified 2026-11-17T07:38:23.908688, SHA256: 7c0eb8aceaaa3980...
+- **BEFORE_AFTER_EVALUATION.md**: 13,110 bytes, modified 2026-11-17T07:39:26.500559, SHA256: 1d4d360492133e6c...
+- **new_change2.md**: MISSING
+- **new_chnage.md**: MISSING
+- **need_for_change.md**: 19,556 bytes, modified 2026-11-17T20:54:03.852829, SHA256: bb969ff795750d3e...
+- **promptaudit.md**: 73,376 bytes, modified 2026-11-17T21:28:38.553767, SHA256: 9474161a7c82af55...
+
+### Logs
+
+### Cache Dirs
+- **.\cache\openf1**: exists=True
+
+### Audit Docs
+
+## Database Schemas
+
+### tyre.db
+- Tables: 29
+  - **backtest_results**: 2,052 rows, 11 columns
+    - id: INTEGER PK
+    - race_id: INTEGER
+    - circuit: TEXT
+    - actual_strategy: TEXT
+    - predicted_strategy: TEXT
+    - rank: INTEGER
+    - percentile: REAL
+    - regret: REAL
+    - was_optimal: INTEGER
+    - n_candidates: INTEGER
+    - created_at: TEXT
+  - **baseline_models**: 5,161 rows, 12 columns
+    - id: INTEGER PK
+    - session_key: INTEGER
+    - driver_number: INTEGER
+    - stint_number: INTEGER
+    - compound: TEXT
+    - baseline_type: TEXT
+    - fuel_effect: REAL
+    - track_evo_effect: REAL
+    - slope: REAL
+    - intercept: REAL
+    - n_laps: INTEGER
+    - created_at: TEXT
+  - **circuit_sc_vsc_model**: 24 rows, 15 columns
+    - id: INTEGER PK
+    - circuit: TEXT
+    - pit_loss: REAL
+    - pit_loss_se: REAL
+    - sc_rate: REAL
+    - vsc_rate: REAL
+    - rf_rate: REAL
+    - sc_count: INTEGER
+    - vsc_count: INTEGER
+    - rf_count: INTEGER
+    - sc_laps: INTEGER
+    - vsc_laps: INTEGER
+    - rf_laps: INTEGER
+    - total_laps: INTEGER
+    - created_at: TEXT
+  - **clean_laps**: 31,431 rows, 21 columns
+    - id: INTEGER PK
+    - session_key: INTEGER
+    - driver_number: INTEGER
+    - lap_number: INTEGER
+    - date_start: TEXT
+    - lap_duration: REAL
+    - duration_sector_1: REAL
+    - duration_sector_2: REAL
+    - duration_sector_3: REAL
+    - i1_speed: REAL
+    - i2_speed: REAL
+    - st_speed: REAL
+    - is_pit_out_lap: INTEGER
+    - stint_number: INTEGER
+    - compound: TEXT
+    - tyre_age_at_start: INTEGER
+    - tyre_age: INTEGER
+    - stint_laps_remaining: INTEGER
+    - corrected_lap_time: REAL
+    - is_in_lap: INTEGER
+    - is_out_lap: INTEGER
+  - **drivers**: 1,436 rows, 11 columns
+    - driver_number: INTEGER PK
+    - session_key: INTEGER PK
+    - meeting_key: INTEGER
+    - broadcast_name: TEXT
+    - full_name: TEXT
+    - name_acronym: TEXT
+    - team_name: TEXT
+    - team_colour: TEXT
+    - first_name: TEXT
+    - last_name: TEXT
+    - country_code: TEXT
+  - **fetch_log**: 877 rows, 7 columns
+    - id: INTEGER PK
+    - endpoint: TEXT NOT NULL
+    - params: TEXT NOT NULL
+    - rows_fetched: INTEGER NOT NULL
+    - fetched_at: TEXT NOT NULL
+    - status: TEXT NOT NULL
+    - error_msg: TEXT
+  - **intervals**: 1,467,500 rows, 7 columns
+    - id: INTEGER PK
+    - session_key: INTEGER
+    - meeting_key: INTEGER
+    - date: TEXT
+    - driver_number: INTEGER
+    - interval: REAL
+    - gap_to_leader: REAL
+  - **lap_exclusions**: 53,519 rows, 6 columns
+    - id: INTEGER PK
+    - session_key: INTEGER
+    - driver_number: INTEGER
+    - lap_number: INTEGER
+    - reason_code: TEXT
+    - reason: TEXT
+  - **laps**: 69,213 rows, 17 columns
+    - id: INTEGER PK
+    - session_key: INTEGER
+    - meeting_key: INTEGER
+    - driver_number: INTEGER
+    - lap_number: INTEGER
+    - date_start: TEXT
+    - lap_duration: REAL
+    - duration_sector_1: REAL
+    - duration_sector_2: REAL
+    - duration_sector_3: REAL
+    - i1_speed: REAL
+    - i2_speed: REAL
+    - st_speed: REAL
+    - is_pit_out_lap: INTEGER
+    - segments_sector_1: TEXT
+    - segments_sector_2: TEXT
+    - segments_sector_3: TEXT
+  - **meetings**: 74 rows, 11 columns
+    - meeting_key: INTEGER PK
+    - meeting_name: TEXT
+    - meeting_official_name: TEXT
+    - location: TEXT
+    - country_code: TEXT
+    - circuit_key: INTEGER
+    - circuit_short_name: TEXT
+    - date_start: TEXT
+    - date_end: TEXT
+    - year: INTEGER
+    - is_cancelled: INTEGER
+  - **mixed_effects_final**: 0 rows, 11 columns
+    - id: INTEGER PK
+    - param_name: TEXT
+    - param_value: REAL
+    - param_se: REAL
+    - model_type: TEXT
+    - fuel_effect: REAL
+    - track_evo_effect: REAL
+    - n_obs: INTEGER
+    - aic: REAL
+    - bic: REAL
+    - created_at: TEXT
+  - **mixed_effects_results**: 1 rows, 4 columns
+    - id: INTEGER PK
+    - result_type: TEXT
+    - result_data: TEXT
+    - created_at: TEXT
+  - **pit_loss_model**: 24 rows, 17 columns
+    - id: INTEGER PK
+    - circuit: TEXT
+    - pit_median: REAL
+    - pit_mean: REAL
+    - pit_std: REAL
+    - pit_count: INTEGER
+    - pit_q25: REAL
+    - pit_q75: REAL
+    - pit_se: REAL
+    - delta_median: REAL
+    - delta_mean: REAL
+    - delta_std: REAL
+    - delta_count: INTEGER
+    - delta_se: REAL
+    - pit_loss_best: REAL
+    - pit_loss_se_best: REAL
+    - created_at: TEXT
+  - **pit_stops**: 2,090 rows, 9 columns
+    - id: INTEGER PK
+    - session_key: INTEGER
+    - meeting_key: INTEGER
+    - driver_number: INTEGER
+    - lap_number: INTEGER
+    - date: TEXT
+    - stop_duration: REAL
+    - lane_duration: REAL
+    - pit_duration: REAL
+  - **positions**: 30,960 rows, 6 columns
+    - id: INTEGER PK
+    - session_key: INTEGER
+    - meeting_key: INTEGER
+    - date: TEXT
+    - driver_number: INTEGER
+    - position: INTEGER
+  - **race_events**: 7,849 rows, 12 columns
+    - id: INTEGER PK
+    - session_key: INTEGER
+    - meeting_key: INTEGER
+    - date: TEXT
+    - driver_number: INTEGER
+    - lap_number: INTEGER
+    - category: TEXT
+    - flag: TEXT
+    - scope: TEXT
+    - sector: INTEGER
+    - qualifying_phase: INTEGER
+    - message: TEXT
+  - **sc_periods**: 79 rows, 11 columns
+    - session_key: INTEGER
+    - circuit: TEXT
+    - year: REAL
+    - type: TEXT
+    - lap_start: INTEGER
+    - lap_end: INTEGER
+    - date_start: TEXT
+    - date_end: TEXT
+    - period_type: TEXT
+    - completeness: INTEGER
+    - rn: INTEGER
+  - **sc_vsc_model**: 21 rows, 4 columns
+    - id: INTEGER PK
+    - param_name: TEXT
+    - param_value: REAL
+    - created_at: TEXT
+  - **sensitivity_results**: 26 rows, 8 columns
+    - id: INTEGER PK
+    - parameter: TEXT
+    - multiplier: REAL
+    - best_strategy: TEXT
+    - best_time: REAL
+    - time_vs_base: REAL
+    - strategy_changed: INTEGER
+    - created_at: TEXT
+  - **sessions**: 304 rows, 10 columns
+    - session_key: INTEGER PK
+    - meeting_key: INTEGER
+    - session_type: TEXT
+    - session_name: TEXT
+    - date_start: TEXT
+    - date_end: TEXT
+    - circuit_key: INTEGER
+    - circuit_short_name: TEXT
+    - year: INTEGER
+    - is_cancelled: INTEGER
+  - **sim_results**: 20,000 rows, 5 columns
+    - id: INTEGER PK
+    - simulation: INTEGER
+    - strategy: TEXT
+    - total_time: REAL
+    - created_at: TEXT
+  - **sim_summary**: 378 rows, 13 columns
+    - id: INTEGER PK
+    - strategy: TEXT
+    - mean_time: REAL
+    - std_time: REAL
+    - se_mean_time: REAL
+    - median_time: REAL
+    - q25_time: REAL
+    - q75_time: REAL
+    - min_time: REAL
+    - max_time: REAL
+    - win_prob: REAL
+    - n_sims: INTEGER
+    - created_at: TEXT
+  - **sqlite_sequence**: 21 rows, 2 columns
+    - name: 
+    - seq: 
+  - **stints**: 3,767 rows, 9 columns
+    - id: INTEGER PK
+    - session_key: INTEGER
+    - meeting_key: INTEGER
+    - driver_number: INTEGER
+    - stint_number: INTEGER
+    - lap_start: INTEGER
+    - lap_end: INTEGER
+    - compound: TEXT
+    - tyre_age_at_start: INTEGER
+  - **survival_results**: 0 rows, 15 columns
+    - id: INTEGER PK
+    - compound: TEXT
+    - n_stints: INTEGER
+    - median_slope: REAL
+    - obs_median_stint: REAL
+    - econ_life_pitloss: REAL
+    - fixed_life_8s: REAL
+    - fixed_life_10s: REAL
+    - fixed_life_12s: REAL
+    - weibull_shape: REAL
+    - weibull_scale: REAL
+    - km_median: REAL
+    - fuel_effect: REAL
+    - track_evo_effect: REAL
+    - created_at: TEXT
+  - **survival_results_v2**: 3 rows, 15 columns
+    - id: INTEGER PK
+    - compound: TEXT
+    - n_stints: INTEGER
+    - median_slope: REAL
+    - obs_median_stint: REAL
+    - econ_life_pitloss: REAL
+    - fixed_life_8s: REAL
+    - fixed_life_10s: REAL
+    - fixed_life_12s: REAL
+    - weibull_shape: REAL
+    - weibull_scale: REAL
+    - km_median: REAL
+    - fuel_effect: REAL
+    - track_evo_effect: REAL
+    - created_at: TEXT
+  - **tyre_model_fits**: 892 rows, 16 columns
+    - id: INTEGER PK
+    - session_key: INTEGER
+    - driver_number: INTEGER
+    - stint_number: INTEGER
+    - compound: TEXT
+    - tyre_age_at_start: INTEGER
+    - fuel_effect: REAL
+    - track_evo_effect: REAL
+    - n_laps: INTEGER
+    - slope: REAL
+    - intercept: REAL
+    - slope_se: REAL
+    - intercept_se: REAL
+    - r2: REAL
+    - model_type: TEXT
+    - created_at: TEXT
+  - **walkforward_results**: 0 rows, 9 columns
+    - id: INTEGER PK
+    - race: TEXT
+    - variant: TEXT
+    - status: TEXT
+    - mae: REAL
+    - rmse: REAL
+    - n_train: INTEGER
+    - n_test: INTEGER
+    - created_at: TEXT
+  - **weather**: 10,434 rows, 11 columns
+    - id: INTEGER PK
+    - session_key: INTEGER
+    - meeting_key: INTEGER
+    - date: TEXT
+    - track_temperature: REAL
+    - air_temperature: REAL
+    - humidity: REAL
+    - pressure: REAL
+    - wind_speed: REAL
+    - wind_direction: REAL
+    - rainfall: REAL
+

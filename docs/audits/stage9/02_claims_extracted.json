@@ -1,0 +1,4 @@
+{
+  "s5_phase5": "|----------|--------|---------------------|-------------------|-------------------------|---------------------|\n| SOFT     | 58     | 0.0677 s/lap        | 24 laps           | 340 laps                | 148 laps            |\n| MEDIUM   | 253    | 0.0557 s/lap        | 27 laps           | 414 laps                | 180 laps            |\n| HARD     | 571    | 0.0441 s/lap        | 30 laps           | 523 laps                | 227 laps            |\n",
+  "s7_fuel": "Fuel model used laps_remaining | Changed to `laps_burned"
+}

@@ -1,0 +1,27 @@
+{
+  "clean_laps_correction": "def compute_corrected_lap_time(row: pd.Series, fuel_effect: float, track_evo_effect: float, \n                                stint_laps_remaining: int, race_lap_number: int) -> float:\n    \"\"\"\n    corrected_lap_time = raw_lap_time + fuel_effect * laps_completed + track_evo_effect * laps_completed\n    FIXED: Uses + sign (fuel burn and track evolution make car faster, so we ADD back)\n    Both effects are proportional to laps completed in the race.\n    \"\"\"\n    raw = row['lap_duration']\n    if pd.isna(raw):\n        return np.nan\n    laps_completed = race_lap_number - 1\n    return raw + (fuel_effect + track_evo_effect) * laps_completed",
+  "simulator_lap_time": "def lap_time(base_pace: float, tyre_age: int, compound: str, \n             lap_number: int, total_laps: int,\n             fuel_effect: float, track_evo_effect: float,\n             compound_degradation: Dict[str, float],\n             noise_std: float, rng: Optional[np.random.Generator],\n             pregen_noise: float = 0.0) -> float:\n    \"\"\"\n    Lap time = base_pace + degradation + fuel + track_evo + noise\n    \n    CORRECTED PHYSICS:\n    - base_pace = median corrected lap time (end-of-race fuel, min fuel)\n    - fuel penalty = fuel_effect * laps_remaining (heavier at start = slower)\n    - track evolution = -track_evo_effect * lap_number (improves over race)\n    - degradation = compound_degradation * tyre_age (wears over stint)\n    \n    Fuel: at lap 1, laps_remaining = total_laps - 1 (max fuel, max penalty)\n    at lap total_laps, laps_remaining = 0 (min fuel, no penalty)\n    \"\"\"\n    deg = compound_degradation.get(compound, 0.04) * tyre_age\n    laps_remaining = total_laps - lap_number\n    fuel = fuel_effect * laps_remaining  # CORRECTED: heavier at start = slower\n    track = -track_evo_effect * lap_number  # negative = faster over time\n    if rng is not None:\n        noise = rng.normal(0, noise_std)\n    else:\n        noise = pregen_noise\n    return base_pace + deg + fuel + track + noise",
+  "collinearity": {
+    "tyre_age": {
+      "tyre_age": 1.0,
+      "lap_number": 0.45351970567860495,
+      "stint_laps_remaining": -0.34199755526929454
+    },
+    "lap_number": {
+      "tyre_age": 0.45351970567860495,
+      "lap_number": 1.0,
+      "stint_laps_remaining": -0.24453935362533952
+    },
+    "stint_laps_remaining": {
+      "tyre_age": -0.34199755526929454,
+      "lap_number": -0.24453935362533952,
+      "stint_laps_remaining": 1.0
+    }
+  },
+  "calibration_values": [
+    [
+      0.035,
+      0.015
+    ]
+  ]
+}

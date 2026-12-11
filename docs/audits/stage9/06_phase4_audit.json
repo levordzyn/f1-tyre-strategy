@@ -1,0 +1,25 @@
+{
+  "mixed_effects_results": [
+    [
+      4,
+      "mixed_effects",
+      "{\"mixed_effects\": {\"driver_random_effects\": {\"n_drivers\": 29, \"tyre_age_slope_mean\": 0.10550739451215228, \"tyre_age_slope_std\": 0.2231939126487732, \"compound_MEDIUM_mean\": -4.520658442732457, \"compound_SOFT_mean\": -3.9025896193298433, \"laps_completed_mean\": -0.16510629979763025, \"intercept_mean\": 93.48502548289339, \"intercept_std\": 5.243255097872462}}, \"compound_models\": {\"SOFT\": {\"tyre_age_coef\": -0.010315124951133481, \"laps_completed_coef\": -0.041541631087621544, \"intercept\": 80.99949858121974, \"n_samples\": 1050}, \"MEDIUM\": {\"tyre_age_coef\": 0.07598672586373832, \"laps_completed_coef\": -0.15350924842569472, \"intercept\": 88.05960318325805, \"n_samples\": 5253}, \"HARD\": {\"tyre_age_coef\": 0.08223204757914027, \"laps_completed_coef\": -0.18748796577792248, \"intercept\": 94.12873939461313, \"n_samples\": 13454}}, \"walkforward\": {\"train_[np.int64(2023)]_test_2024\": {\"train_years\": [\"2023\"], \"test_year\": \"2024\", \"mae\": 8.258606063524196, \"rmse\": 10.031863388913441, \"baseline_mae\": 8.417830454545454, \"improvement\": 0.15922439102125807, \"n_train\": 7343, \"n_test\": 8800, \"coefficients\": [0.024822562579205208, -4.8112788688045605, -8.73429826342267, -0.11354387459713089], \"intercept\": 92.29261034059459}, \"train_[np.int64(2023), np.int64(2024)]_test_2025\": {\"train_years\": [\"2023\", \"2024\"], \"test_year\": \"2025\", \"mae\": 8.71899337645588, \"rmse\": 9.655054179040313, \"baseline_mae\": 9.266605146651909, \"improvement\": 0.5476117701960295, \"n_train\": 16143, \"n_test\": 3614, \"coefficients\": [0.04154103184254187, -4.435155061822628, -7.402676669446031, -0.1446112529005863], \"intercept\": 93.35695336373806}}}",
+      "2026-11-17 04:39:21"
+    ]
+  ],
+  "walkforward_results": [],
+  "baseline_counts": [
+    [
+      "compound_pooled",
+      3
+    ],
+    [
+      "constant_pace",
+      2579
+    ],
+    [
+      "recent_3_laps",
+      2579
+    ]
+  ]
+}

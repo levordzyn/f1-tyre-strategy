@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "f1-tyre-strategy"
+version = "1.0.0"
+description = "F1 tyre degradation modelling and Monte Carlo race strategy simulator"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastf1>=3.9,<4",
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "python-dotenv>=1.0",
+  "requests>=2.31",
+  "scikit-learn>=1.4",
+  "scipy>=1.11",
+  "statsmodels>=0.14",
+]
+
+[tool.setuptools.packages.find]
+include = ["f1_strategy*"]

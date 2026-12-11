@@ -1,0 +1,2213 @@
+{
+  "timestamp": "2026-11-17T21:32:34.726027",
+  "root": ".",
+  "git": {
+    "branch": "N/A",
+    "commit": "N/A",
+    "status": "N/A",
+    "error": "Command '['git', 'branch', '--show-current']' returned non-zero exit status 128."
+  },
+  "file_inventories": {
+    "python_scripts": [
+      {
+        "name": "fetch_openf1.py",
+        "size": 26650,
+        "modified": "2026-11-17T08:23:12.206004",
+        "sha256": "13bca963feaf5dfd451f083ebbc378c8777e3befbddfb64e941a96f4a8923942"
+      },
+      {
+        "name": "clean_laps_v3.py",
+        "size": 26070,
+        "modified": "2026-11-17T10:40:14.773695",
+        "sha256": "378de2d338e90d6d5658dcbefb2c3974e069c38471b62af8a134716eb8e2e047"
+      },
+      {
+        "name": "phase3_rebuild.py",
+        "size": 14545,
+        "modified": "2026-11-17T21:04:07.461919",
+        "sha256": "12ab13657431f0e439404b38b308587fa733c6c8c1faab8f7a2853627ce0fb8a"
+      },
+      {
+        "name": "stage4_mixed_effects.py",
+        "size": 16400,
+        "modified": "2026-11-17T11:39:11.515990",
+        "sha256": "b06ff7ddb29969737fb8eed36223f04b1a13d60740e978c53945a209c4033d57"
+      },
+      {
+        "name": "stage5_survival_v6.py",
+        "size": 16604,
+        "modified": "2026-11-17T12:05:49.902587",
+        "sha256": "c18b2b15979c683e415e4f73af89d3fac2ca46cb58767003f7f01418657f2a9c"
+      },
+      {
+        "name": "pit_sc_model_final.py",
+        "size": 18805,
+        "modified": "2026-11-17T19:42:12.127236",
+        "sha256": "060a23359ae5c405cb0170d55da1879a8fcc20127b85428a3b76e5a5116d9d05"
+      },
+      {
+        "name": "simulator_v2.py",
+        "size": 20460,
+        "modified": "2026-11-17T21:03:46.246544",
+        "sha256": "101a6d088bf3bd7e6e3dc6053fc331cf18009345ee7b0e29a933ad93f4b676f4"
+      },
+      {
+        "name": "phase8_backtest_only.py",
+        "size": 8091,
+        "modified": "2026-11-17T20:26:24.554218",
+        "sha256": "4bff51a3bbedf20e583086a96207d5e76ed9d647359f2d1e8261287654f834e0"
+      },
+      {
+        "name": "phase8_sensitivity.py",
+        "size": 4171,
+        "modified": "2026-11-17T20:27:17.238459",
+        "sha256": "18f26381542faa57cc736d25857b876d446c6c39d13bc98fe0e6722955010eab"
+      },
+      {
+        "name": "fix_sc_periods_v4.py",
+        "size": 1902,
+        "modified": "2026-11-17T19:38:47.025168",
+        "sha256": "5a6a5823c68f79cd45592215ebeb10315b6a9e187f982415e70282a4bd7b0370"
+      }
+    ],
+    "sql_files": [],
+    "databases": [
+      {
+        "name": "tyre.db",
+        "size": 230023168,
+        "modified": "2026-11-17T21:08:58.173347",
+        "sha256": "0e8e8efba10ba0e8f4680082d526533045775596eae7fb282fb50a5c8cba619e"
+      },
+      {
+        "name": "f1.db",
+        "status": "MISSING"
+      }
+    ],
+    "documentation": [
+      {
+        "name": "PROJECT_ARCHITECTURE.md",
+        "size": 27737,
+        "modified": "2026-11-17T21:05:58.243659",
+        "sha256": "30b0b1c72f409a750c54e4bef33bec580947747c23af4c3cb862932cb3946d2b"
+      },
+      {
+        "name": "STAGE4_SUMMARY.md",
+        "size": 5731,
+        "modified": "2026-11-17T11:41:12.962437",
+        "sha256": "9e43b77e06d6e357e1aff8051a501cbb900a72e84576a50cabe6170679242eab"
+      },
+      {
+        "name": "STAGE5_SUMMARY.md",
+        "size": 4205,
+        "modified": "2026-11-17T12:07:33.841684",
+        "sha256": "bfc7ddf899675f05323427b962ecd6ce2d1001f78dac7edea71b139a1e947abe"
+      },
+      {
+        "name": "STAGE6_SUMMARY.md",
+        "size": 5507,
+        "modified": "2026-11-17T19:43:43.102397",
+        "sha256": "e04f5b11815dda721071d445ffe63714030fece9eea816691ca5a7ad35d49b43"
+      },
+      {
+        "name": "STAGE7_SUMMARY.md",
+        "size": 5335,
+        "modified": "2026-11-17T20:06:04.611642",
+        "sha256": "a170c9a126e20eb49eb94615d45a27a0c9a791a2122111ed94bcb6138b76e8ce"
+      },
+      {
+        "name": "STAGE8_SUMMARY.md",
+        "size": 5426,
+        "modified": "2026-11-17T20:28:36.367215",
+        "sha256": "2e2083b9e208fdaad4421f4759e2edda4a12de1c1660c569dbc51fadcc6f3230"
+      },
+      {
+        "name": "REPAIR_CHANGELOG.md",
+        "size": 21238,
+        "modified": "2026-11-17T21:07:50.087374",
+        "sha256": "d17a08bade1ee0b4744c1ddf4d89dfc3cf65cef46425bd488327637922b2e392"
+      },
+      {
+        "name": "LIMITATIONS.md",
+        "size": 11075,
+        "modified": "2026-11-17T21:07:09.824889",
+        "sha256": "ee36759a6903a467f8d40469b28892fb284d2ac6a17cc023b04222bbf1a33a0b"
+      },
+      {
+        "name": "COMPLETE_TECHNICAL_AUDIT.md",
+        "size": 14340,
+        "modified": "2026-11-17T07:32:04.398899",
+        "sha256": "48ae1c8ff5c70c0629693f65215cac6ea61037d3fc39ff907ca993c260e23288"
+      },
+      {
+        "name": "DATA_QUALITY_REPORT.md",
+        "size": 9542,
+        "modified": "2026-11-17T07:34:07.129690",
+        "sha256": "7fb4477ddce79c6b750ad2c764179f8729e3b6fff63cfdd97f62c0b5b5c2fbe0"
+      },
+      {
+        "name": "MATHEMATICAL_AUDIT.md",
+        "size": 14776,
+        "modified": "2026-11-17T07:35:10.777283",
+        "sha256": "b90e39daf7ca72dbc7752c0a1d19c1015b9f0af0bb715782066f0cd129b1b917"
+      },
+      {
+        "name": "MODEL_IMPROVEMENT_PLAN.md",
+        "size": 17202,
+        "modified": "2026-11-17T07:36:18.587662",
+        "sha256": "5b2e2673f7975957fab97f0c2666b799d0800cbcf9fabf154975f4c6f8c8716c"
+      },
+      {
+        "name": "TEST_REPORT.md",
+        "size": 12029,
+        "modified": "2026-11-17T07:38:23.908688",
+        "sha256": "7c0eb8aceaaa3980053814387dbd5154170dfefa0c69bec382be48876f0d3643"
+      },
+      {
+        "name": "BEFORE_AFTER_EVALUATION.md",
+        "size": 13110,
+        "modified": "2026-11-17T07:39:26.500559",
+        "sha256": "1d4d360492133e6cb7cca9a0e56c67ff7fe18d56b3880ea5e418ab65cbecdfac"
+      },
+      {
+        "name": "new_change2.md",
+        "status": "MISSING"
+      },
+      {
+        "name": "new_chnage.md",
+        "status": "MISSING"
+      },
+      {
+        "name": "need_for_change.md",
+        "size": 19556,
+        "modified": "2026-11-17T20:54:03.852829",
+        "sha256": "bb969ff795750d3e16ddcbf94e99ae22b92543492e65952583128b835f842dd3"
+      },
+      {
+        "name": "promptaudit.md",
+        "size": 73376,
+        "modified": "2026-11-17T21:28:38.553767",
+        "sha256": "9474161a7c82af554056a598474dc8e7df953bc7353637504dc0fb6621f3a739"
+      }
+    ],
+    "logs": [],
+    "cache_dirs": [
+      {
+        "path": ".\\cache\\openf1",
+        "exists": true
+      }
+    ],
+    "audit_docs": []
+  },
+  "database_schemas": {
+    "tyre.db": {
+      "tables": [
+        "backtest_results",
+        "baseline_models",
+        "circuit_sc_vsc_model",
+        "clean_laps",
+        "drivers",
+        "fetch_log",
+        "intervals",
+        "lap_exclusions",
+        "laps",
+        "meetings",
+        "mixed_effects_final",
+        "mixed_effects_results",
+        "pit_loss_model",
+        "pit_stops",
+        "positions",
+        "race_events",
+        "sc_periods",
+        "sc_vsc_model",
+        "sensitivity_results",
+        "sessions",
+        "sim_results",
+        "sim_summary",
+        "sqlite_sequence",
+        "stints",
+        "survival_results",
+        "survival_results_v2",
+        "tyre_model_fits",
+        "walkforward_results",
+        "weather"
+      ],
+      "table_details": {
+        "backtest_results": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "race_id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "circuit",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "actual_strategy",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "predicted_strategy",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "rank",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "percentile",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "regret",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "was_optimal",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "n_candidates",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 2052
+        },
+        "baseline_models": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "session_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "driver_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "stint_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "compound",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "baseline_type",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "fuel_effect",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "track_evo_effect",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "slope",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "intercept",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "n_laps",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 5161
+        },
+        "circuit_sc_vsc_model": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "circuit",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "pit_loss",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "pit_loss_se",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "sc_rate",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "vsc_rate",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "rf_rate",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "sc_count",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "vsc_count",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "rf_count",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "sc_laps",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "vsc_laps",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "rf_laps",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "total_laps",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 24
+        },
+        "clean_laps": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "session_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "driver_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "lap_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "date_start",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "lap_duration",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "duration_sector_1",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "duration_sector_2",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "duration_sector_3",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "i1_speed",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "i2_speed",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "st_speed",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "is_pit_out_lap",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "stint_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "compound",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "tyre_age_at_start",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "tyre_age",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "stint_laps_remaining",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "corrected_lap_time",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "is_in_lap",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "is_out_lap",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 31431
+        },
+        "drivers": {
+          "columns": [
+            {
+              "name": "driver_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "session_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 2
+            },
+            {
+              "name": "meeting_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "broadcast_name",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "full_name",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "name_acronym",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "team_name",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "team_colour",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "first_name",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "last_name",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "country_code",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 1436
+        },
+        "fetch_log": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "endpoint",
+              "type": "TEXT",
+              "notnull": 1,
+              "pk": 0
+            },
+            {
+              "name": "params",
+              "type": "TEXT",
+              "notnull": 1,
+              "pk": 0
+            },
+            {
+              "name": "rows_fetched",
+              "type": "INTEGER",
+              "notnull": 1,
+              "pk": 0
+            },
+            {
+              "name": "fetched_at",
+              "type": "TEXT",
+              "notnull": 1,
+              "pk": 0
+            },
+            {
+              "name": "status",
+              "type": "TEXT",
+              "notnull": 1,
+              "pk": 0
+            },
+            {
+              "name": "error_msg",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 877
+        },
+        "intervals": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "session_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "meeting_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "date",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "driver_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "interval",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "gap_to_leader",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 1467500
+        },
+        "lap_exclusions": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "session_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "driver_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "lap_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "reason_code",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "reason",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 53519
+        },
+        "laps": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "session_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "meeting_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "driver_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "lap_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "date_start",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "lap_duration",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "duration_sector_1",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "duration_sector_2",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "duration_sector_3",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "i1_speed",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "i2_speed",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "st_speed",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "is_pit_out_lap",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "segments_sector_1",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "segments_sector_2",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "segments_sector_3",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 69213
+        },
+        "meetings": {
+          "columns": [
+            {
+              "name": "meeting_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "meeting_name",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "meeting_official_name",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "location",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "country_code",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "circuit_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "circuit_short_name",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "date_start",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "date_end",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "year",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "is_cancelled",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 74
+        },
+        "mixed_effects_final": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "param_name",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "param_value",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "param_se",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "model_type",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "fuel_effect",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "track_evo_effect",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "n_obs",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "aic",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "bic",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 0
+        },
+        "mixed_effects_results": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "result_type",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "result_data",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 1
+        },
+        "pit_loss_model": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "circuit",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "pit_median",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "pit_mean",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "pit_std",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "pit_count",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "pit_q25",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "pit_q75",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "pit_se",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "delta_median",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "delta_mean",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "delta_std",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "delta_count",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "delta_se",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "pit_loss_best",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "pit_loss_se_best",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 24
+        },
+        "pit_stops": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "session_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "meeting_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "driver_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "lap_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "date",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "stop_duration",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "lane_duration",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "pit_duration",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 2090
+        },
+        "positions": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "session_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "meeting_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "date",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "driver_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "position",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 30960
+        },
+        "race_events": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "session_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "meeting_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "date",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "driver_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "lap_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "category",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "flag",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "scope",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "sector",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "qualifying_phase",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "message",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 7849
+        },
+        "sc_periods": {
+          "columns": [
+            {
+              "name": "session_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "circuit",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "year",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "type",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "lap_start",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "lap_end",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "date_start",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "date_end",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "period_type",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "completeness",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "rn",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 79
+        },
+        "sc_vsc_model": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "param_name",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "param_value",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 21
+        },
+        "sensitivity_results": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "parameter",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "multiplier",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "best_strategy",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "best_time",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "time_vs_base",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "strategy_changed",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 26
+        },
+        "sessions": {
+          "columns": [
+            {
+              "name": "session_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "meeting_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "session_type",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "session_name",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "date_start",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "date_end",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "circuit_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "circuit_short_name",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "year",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "is_cancelled",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 304
+        },
+        "sim_results": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "simulation",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "strategy",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "total_time",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 20000
+        },
+        "sim_summary": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "strategy",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "mean_time",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "std_time",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "se_mean_time",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "median_time",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "q25_time",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "q75_time",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "min_time",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "max_time",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "win_prob",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "n_sims",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 378
+        },
+        "sqlite_sequence": {
+          "columns": [
+            {
+              "name": "name",
+              "type": "",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "seq",
+              "type": "",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 21
+        },
+        "stints": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "session_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "meeting_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "driver_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "stint_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "lap_start",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "lap_end",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "compound",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "tyre_age_at_start",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 3767
+        },
+        "survival_results": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "compound",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "n_stints",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "median_slope",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "obs_median_stint",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "econ_life_pitloss",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "fixed_life_8s",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "fixed_life_10s",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "fixed_life_12s",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "weibull_shape",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "weibull_scale",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "km_median",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "fuel_effect",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "track_evo_effect",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 0
+        },
+        "survival_results_v2": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "compound",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "n_stints",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "median_slope",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "obs_median_stint",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "econ_life_pitloss",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "fixed_life_8s",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "fixed_life_10s",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "fixed_life_12s",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "weibull_shape",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "weibull_scale",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "km_median",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "fuel_effect",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "track_evo_effect",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 3
+        },
+        "tyre_model_fits": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "session_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "driver_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "stint_number",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "compound",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "tyre_age_at_start",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "fuel_effect",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "track_evo_effect",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "n_laps",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "slope",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "intercept",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "slope_se",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "intercept_se",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "r2",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "model_type",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 892
+        },
+        "walkforward_results": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "race",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "variant",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "status",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "mae",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "rmse",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "n_train",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "n_test",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 0
+        },
+        "weather": {
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 1
+            },
+            {
+              "name": "session_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "meeting_key",
+              "type": "INTEGER",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "date",
+              "type": "TEXT",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "track_temperature",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "air_temperature",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "humidity",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "pressure",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "wind_speed",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "wind_direction",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            },
+            {
+              "name": "rainfall",
+              "type": "REAL",
+              "notnull": 0,
+              "pk": 0
+            }
+          ],
+          "row_count": 10434
+        }
+      }
+    }
+  }
+}

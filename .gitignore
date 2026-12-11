@@ -1,0 +1,40 @@
+# Secrets
+credentials.env
+.env
+.env.*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Generated/runtime data
+cache/
+logs/
+data/*.db
+data/*.db-*
+data/backups/
+*.log
+*.err
+*.db
+*.db-wal
+*.db-shm
+*.db.backup*
+
+# Local-only archive of legacy scripts, internal notes, and personal drafts
+_local_archive/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
