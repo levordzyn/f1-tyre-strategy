@@ -1,5 +1,7 @@
 # F1 Tyre Degradation & Race Strategy
 
+[![CI](https://github.com/levordzyn/f1-tyre-strategy/actions/workflows/ci.yml/badge.svg)](https://github.com/levordzyn/f1-tyre-strategy/actions/workflows/ci.yml)
+
 An auditable Formula 1 data project: ingest race data, clean laps, estimate tyre
 degradation, and compare pit strategies with a Monte Carlo simulator.
 
@@ -20,6 +22,7 @@ are documented with their limitations.
 │   └── audits/                  # project audit and data-quality checks
 ├── tests/                       # smoke test and FastF1 access probe
 ├── docs/                        # architecture, reports, limitations
+├── .github/workflows/           # CI: install, compile, import, audit
 ├── data/                        # generated databases (ignored by Git)
 ├── cache/                       # API/FastF1 cache (ignored by Git)
 ├── logs/                        # ingestion logs (ignored by Git)
